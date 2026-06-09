@@ -1,68 +1,47 @@
-# BLM0463 Veri Madenciliğine Giriş Proje Ödevi
+# Steel Plates Fault Classification Using Decision Trees
 
-## Proje Başlığı
-Decision Tree Algoritması ile Steel Plates Faults Veri Seti Üzerinde Hata Türü Sınıflandırması
+## English
 
-## Öğrenci Bilgileri
-- Ad Soyad: Kübra Kaya
-- Öğrenci No: 23360859736
-- Ders: BLM0463 Veri Madenciliğine Giriş
-- Yöntem: Decision Tree Based Methods
-- Veri Seti: Steel Plates Faults
+This project focuses on the classification of surface defects in steel plates using the Steel Plates Faults dataset from the UCI Machine Learning Repository.
 
-## Projenin Amacı
-Bu projede UCI Machine Learning Repository üzerinde yer alan Steel Plates Faults veri seti kullanılarak çelik levhalarda oluşan yüzey hata türlerinin sınıflandırılması amaçlanmıştır.
+A Decision Tree classifier was developed and optimized using GridSearchCV to improve classification performance. The model was evaluated using multiple performance metrics, including Accuracy, Precision, Recall, Specificity, and F1-Score.
 
-## Kullanılan Yöntem
-Projede sınıflandırma yöntemi olarak Decision Tree algoritması kullanılmıştır. Model performansını artırmak için GridSearchCV ile hiperparametre optimizasyonu yapılmıştır.
+### Dataset Information
 
-## Veri Seti
-Steel Plates Faults veri seti:
-- 1941 örnek
-- 27 bağımsız özellik
-- 7 hata sınıfı
+* 1941 samples
+* 27 numerical features
+* 7 defect classes
 
-Hata sınıfları:
-- Pastry
-- Z_Scratch
-- K_Scratch
-- Stains
-- Dirtiness
-- Bumps
-- Other_Faults
+Defect Classes:
 
-## Değerlendirme Metrikleri
-Model performansı aşağıdaki metriklerle değerlendirilmiştir:
-- Accuracy
-- Precision
-- Recall / Sensitivity
-- Specificity
-- F1-score
+* Pastry
+* Z_Scratch
+* K_Scratch
+* Stains
+* Dirtiness
+* Bumps
+* Other_Faults
 
-## Proje Dosyaları
-- `main.py`: Projenin ana Python kod dosyası
-- `requirements.txt`: Gerekli Python kütüphaneleri
-- `figures/`: Kod çalıştırıldığında oluşturulan grafiklerin kaydedileceği klasör
-- `model_performance_results.csv`: Model performans sonuçları
-- `class_based_specificity_results.csv`: Sınıf bazlı specificity sonuçları
-- `feature_importance_top_15.csv`: En önemli 15 özellik
+---
 
-## Çalıştırma Adımları
+## Türkçe
 
-Önce gerekli kütüphaneleri yükleyin:
+Bu projede, UCI Machine Learning Repository'de yer alan Steel Plates Faults veri seti kullanılarak çelik levhalarda oluşan yüzey hatalarının sınıflandırılması amaçlanmıştır.
 
-```bash
-pip install -r requirements.txt
-```
+Sınıflandırma işlemi için Decision Tree algoritması kullanılmış ve model performansını artırmak amacıyla GridSearchCV ile hiperparametre optimizasyonu gerçekleştirilmiştir.
 
-Sonra ana dosyayı çalıştırın:
+### Veri Seti Bilgileri
 
-```bash
-python main.py
-```
+* 1941 örnek
+* 27 özellik
+* 7 hata sınıfı
 
-Kod çalıştırıldığında grafikler `figures` klasörü içine kaydedilir.
+Hata Türleri:
 
-## Kaynaklar
-- Buscema, M., Terzi, S., & Tastle, W. (2010). Steel Plates Faults [Dataset]. UCI Machine Learning Repository. DOI: 10.24432/C5J88N.
-- Kazemi, M. A. A., Hajian, S., & Kiani, N. (2018). Quality Control and Classification of Steel Plates Faults Using Data Mining. Applied Mathematics & Information Sciences Letters, 6(2), 59–67. DOI: 10.18576/amisl/060202.
+* Pastry
+* Z_Scratch
+* K_Scratch
+* Stains
+* Dirtiness
+* Bumps
+* Other_Faults
